@@ -10,6 +10,8 @@ files (podcasts).
 
 # Latest news
 
+_March 15, 2015_: Moved to GitHub.
+
 _July 23, 2013_: Now this project is powered by [FreeRTOS](http://www.freertos.org). Only N1100 port is working. If you need an old OS-less version, take a look at a [legacy](https://github.com/politechnik/walkgeek/tree/legacy) branch.
 
 _June 12, 2013_: STM32F4Discovery board port.
